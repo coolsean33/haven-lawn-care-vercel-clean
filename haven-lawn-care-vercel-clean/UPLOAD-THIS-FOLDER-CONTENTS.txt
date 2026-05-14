@@ -1,0 +1,11 @@
+IMPORTANT:
+Do NOT upload this ZIP file itself to GitHub.
+
+1. Unzip the download.
+2. Open the unzipped folder.
+3. Upload ALL files and folders inside it to the ROOT of your GitHub repository.
+   You should see package.json, index.html, src/, api/, and package-lock.json in GitHub.
+4. Click "Commit changes" in GitHub.
+5. Then import that repository into Vercel.
+
+If GitHub only shows one .zip file, Vercel will not deploy the website.
